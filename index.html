@@ -1,0 +1,18 @@
+<!doctype html><html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>রডের ওজন ক্যালকুলেটর · Rebar Weight Calculator</title>
+<meta name="description" content="রডের ব্যাস, দৈর্ঘ্য ও সংখ্যা থেকে ওজন (kg/ton), খরচ এবং রিং/স্টিরাপের দৈর্ঘ্য ও সংখ্যা। d²/162.2 সূত্র।">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><h1>রডের ওজন ক্যালকুলেটর</h1><p>Rebar weight &amp; stirrup length · kg/m = π/4·d²·7850</p></header><main>
+<div class="card"><h3 style="margin-top:0">রডের ওজন</h3>
+<div class="grid"><div><label for="d">ব্যাস (mm)</label><select id="d"></select></div><div><label for="len">প্রতিটির দৈর্ঘ্য (m)</label><input id="len" type="number" step="any" value="12"></div>
+<div><label for="n">সংখ্যা</label><input id="n" type="number" value="10"></div><div><label for="rate">দর (৳/kg) – ঐচ্ছিক</label><input id="rate" type="number" step="any" placeholder="যেমন আপনার বাজারদর"></div></div>
+<div class="out" id="w"></div></div>
+<div class="card"><h3 style="margin-top:0">রিং / স্টিরাপ</h3>
+<div class="grid"><div><label for="sb">প্রস্থ b (mm)</label><input id="sb" type="number" value="300"></div><div><label for="sh">উচ্চতা h (mm)</label><input id="sh" type="number" value="450"></div>
+<div><label for="sc">ক্লিয়ার কভার (mm)</label><input id="sc" type="number" value="40"></div><div><label for="sd">রিং-এর ব্যাস (mm)</label><select id="sd"></select></div>
+<div><label for="sp">ব্যবধান (mm)</label><input id="sp" type="number" value="150"></div><div><label for="ss">বিমের দৈর্ঘ্য (m)</label><input id="ss" type="number" step="any" value="3"></div></div>
+<div class="out" id="s"></div>
+<p class="note">রিং-এর দৈর্ঘ্য = ২(b−২কভার + h−২কভার) + হুকের জন্য ২×১০d (হুকের মান পরিবর্তনযোগ্য নয়, আনুমানিক)। কোডের হুক/ল্যাপ নিয়ম ও আপনার ড্রয়িং অনুসরণ করুন।</p></div>
+<div class="card"><h3 style="margin-top:0">রডের ওজন তালিকা</h3><div class="scroll"><table id="tbl"></table></div></div>
+</main><footer>Open source · MIT License · আনুমানিক হিসাব, সাইটে প্রকৃত ওজন ভিন্ন হতে পারে</footer>
+<script src="logic.js"></script><script src="app.js"></script></body></html>
